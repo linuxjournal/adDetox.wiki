@@ -1,0 +1,2 @@
+## Help Us Detox Online Publishing from its Addiction to Tracking-Based Advertising
+Linux Journal will be the first online publication to agree to readers' terms, rather than the other way around. The potential benefits of this reader-driven model for publishing, advertising, and the whole networked world are huge. Our deadline for getting this started is 25 May, and we want your help.
